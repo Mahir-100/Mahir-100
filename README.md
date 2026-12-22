@@ -1,10 +1,6 @@
 # Mahir Mohamed
 
-Data analyst in London. I use SQL, Python, R and Power BI to find out why numbers change and explain it clearly.
-
-I have a First in Economics with Econometrics from Goldsmiths, University of London. Since then I have been a data analyst intern at Victoria Solutions and completed a data analyst bootcamp with IO-Sphere, working with BigQuery and Power BI on data from a simulated e-commerce company.
-
-I'm looking for a junior data, BI or insight analyst role, and I'm available now.
+Data analyst in London. First in Economics with Econometrics. SQL, Python, R and Power BI. Looking for junior data and BI roles.
 
 ## Projects
 
